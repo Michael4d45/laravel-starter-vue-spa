@@ -2,7 +2,7 @@
 import { ref } from 'vue';
 import { useRouter } from 'vue-router';
 import { useOfflineBlock } from '@/composables/useOfflineBlock';
-import { modal } from '@/lib/modal';
+import { toast } from '@/lib/toast';
 import { useAuthStore } from '@/stores/auth';
 
 const auth = useAuthStore();
@@ -16,16 +16,16 @@ const passwordConfirmation = ref('');
 
 const handleSubmit = async () => {
     if (isBlocked.value) {
-        modal.alert({ message: blockReason.value || 'Offline' });
+        toast.warning({ message: blockReason.value || 'Offline' });
         return;
     }
 
     if (password.value.length < 8) {
-        modal.alert({ message: 'Password must be at least 8 characters' });
+        toast.error({ message: 'Password must be at least 8 characters' });
         return;
     }
     if (password.value !== passwordConfirmation.value) {
-        modal.alert({ message: 'Passwords do not match' });
+        toast.error({ message: 'Passwords do not match' });
         return;
     }
 
@@ -40,7 +40,7 @@ const handleSubmit = async () => {
         await router.push('/');
         return;
     }
-    modal.alert({ message: result.message });
+    toast.error({ message: result.message });
 };
 </script>
 

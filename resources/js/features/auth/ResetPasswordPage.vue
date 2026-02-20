@@ -3,7 +3,7 @@ import { ref } from 'vue';
 import { useRoute } from 'vue-router';
 import { useOfflineBlock } from '@/composables/useOfflineBlock';
 import { resetPassword } from '@/lib/api/client';
-import { modal } from '@/lib/modal';
+import { toast } from '@/lib/toast';
 
 const route = useRoute();
 const isSubmitted = ref(false);
@@ -14,7 +14,7 @@ const { isBlocked, blockReason } = useOfflineBlock();
 
 const handleSubmit = async () => {
     if (isBlocked.value) {
-        modal.alert({ message: blockReason.value || 'Offline' });
+        toast.warning({ message: blockReason.value || 'Offline' });
         return;
     }
 
@@ -45,7 +45,7 @@ const handleSubmit = async () => {
         return;
     }
 
-    modal.alert({ message: result.message });
+    toast.error({ message: result.message });
 };
 </script>
 

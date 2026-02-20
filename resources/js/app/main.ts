@@ -1,7 +1,7 @@
 import { createPinia } from 'pinia';
 import { createApp } from 'vue';
 
-import { modal } from '@/lib/modal';
+import { toast } from '@/lib/toast';
 import { useAuthStore } from '@/stores/auth';
 import App from './App.vue';
 import router from './router';
@@ -19,9 +19,9 @@ void authStore.fetchUser();
 const urlParams = new URLSearchParams(window.location.search);
 const authStatus = urlParams.get('auth');
 if (authStatus === 'success') {
-    modal.alert({ message: 'Logged in successfully' });
+    toast.success({ message: 'Logged in successfully' });
 } else if (authStatus === 'error') {
-    modal.alert({
+    toast.error({
         message:
             urlParams.get('message') ||
             'An error occurred during authentication',

@@ -2,7 +2,7 @@
 import { ref } from 'vue';
 import { useRouter } from 'vue-router';
 import { useOfflineBlock } from '@/composables/useOfflineBlock';
-import { modal } from '@/lib/modal';
+import { toast } from '@/lib/toast';
 import { useAuthStore } from '@/stores/auth';
 
 const auth = useAuthStore();
@@ -15,7 +15,7 @@ const remember = ref(false);
 
 const handleSubmit = async () => {
     if (isBlocked.value) {
-        modal.alert({ message: blockReason.value || 'Offline' });
+        toast.warning({ message: blockReason.value || 'Offline' });
         return;
     }
 
@@ -31,11 +31,11 @@ const handleSubmit = async () => {
     }
 
     if (result._tag === 'ValidationError') {
-        modal.alert({ message: result.message });
+        toast.error({ message: result.message });
         return;
     }
 
-    modal.alert({ message: result.message });
+    toast.error({ message: result.message });
 };
 </script>
 

@@ -11,7 +11,7 @@ import {
 import { useRouter } from 'vue-router';
 import AppearanceToggleTab from '@/components/ui/AppearanceToggleTab.vue';
 import { useSidebarMode } from '@/composables/useSidebarMode';
-import { modal } from '@/lib/modal';
+import { toast } from '@/lib/toast';
 import { useAuthStore } from '@/stores/auth';
 
 const props = defineProps<{ onItemClick?: () => void }>();
@@ -28,7 +28,7 @@ const handleLogout = async () => {
         await router.push('/');
         props.onItemClick?.();
     } else {
-        modal.alert({ message: result.message });
+        toast.error({ message: result.message });
     }
 };
 

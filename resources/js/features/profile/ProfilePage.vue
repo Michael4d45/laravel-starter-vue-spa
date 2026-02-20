@@ -2,7 +2,7 @@
 import { ref } from 'vue';
 import { useRouter } from 'vue-router';
 import { resendVerificationEmail } from '@/lib/api/client';
-import { modal } from '@/lib/modal';
+import { toast } from '@/lib/toast';
 import { useAuthStore } from '@/stores/auth';
 
 const auth = useAuthStore();
@@ -14,14 +14,14 @@ const handleLogout = async () => {
     if (result._tag === 'Success') {
         await router.push('/');
     } else {
-        modal.alert({ message: result.message });
+        toast.error({ message: result.message });
     }
 };
 
 const handleDisconnectGoogle = async () => {
     const result = await auth.disconnectGoogle();
     if (result._tag !== 'Success') {
-        modal.alert({ message: result.message });
+        toast.error({ message: result.message });
     }
 };
 
@@ -29,9 +29,9 @@ const handleResendVerification = async () => {
     isResendingVerification.value = true;
     const result = await resendVerificationEmail();
     if (result._tag === 'Success') {
-        modal.alert({ message: 'Verification link sent!' });
+        toast.success({ message: 'Verification link sent!' });
     } else {
-        modal.alert({
+        toast.error({
             message: result.message || 'Failed to send verification link',
         });
     }

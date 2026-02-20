@@ -2,7 +2,7 @@
 import { onMounted, ref } from 'vue';
 import { useOfflineBlock } from '@/composables/useOfflineBlock';
 import { showContent } from '@/lib/api/client';
-import { modal } from '@/lib/modal';
+import { toast } from '@/lib/toast';
 import type { ContentData } from '@/schemas/App/Data/Models';
 
 const content = ref<readonly ContentData[]>([]);
@@ -14,17 +14,17 @@ const loadContent = async () => {
         content.value = result.data.content;
         return;
     }
-    modal.alert({ message: result.message });
+    toast.error({ message: result.message });
 };
 
 const handleCreateContent = () => {
     if (isBlocked.value) {
-        modal.alert({
+        toast.warning({
             message: blockReason.value || 'Cannot create content while offline',
         });
         return;
     }
-    modal.alert({
+    toast.success({
         message: 'Content created successfully (online simulation)!',
     });
 };

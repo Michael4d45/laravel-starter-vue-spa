@@ -2,7 +2,7 @@
 import { ref } from 'vue';
 import { useOfflineBlock } from '@/composables/useOfflineBlock';
 import { sendPasswordResetLink } from '@/lib/api/client';
-import { modal } from '@/lib/modal';
+import { toast } from '@/lib/toast';
 
 const email = ref('');
 const isSubmitted = ref(false);
@@ -10,7 +10,7 @@ const { isBlocked, blockReason } = useOfflineBlock();
 
 const handleSubmit = async () => {
     if (isBlocked.value) {
-        modal.alert({ message: blockReason.value || 'Offline' });
+        toast.warning({ message: blockReason.value || 'Offline' });
         return;
     }
     const result = await sendPasswordResetLink(email.value);
@@ -18,7 +18,7 @@ const handleSubmit = async () => {
         isSubmitted.value = true;
         return;
     }
-    modal.alert({ message: result.message });
+    toast.error({ message: result.message });
 };
 </script>
 
