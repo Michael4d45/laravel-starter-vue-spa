@@ -19,6 +19,7 @@ export const useAuthStore = defineStore('auth', {
         user: null as UserData | null,
         hasFetchedUser: false,
         isLoading: false,
+        isFetchingUser: false,
     }),
     getters: {
         isAuthenticated: (state) => !!state.user,
@@ -66,17 +67,17 @@ export const useAuthStore = defineStore('auth', {
         },
 
         async fetchUser() {
-            if (this.isLoading) {
+            if (this.isFetchingUser) {
                 return;
             }
-            this.isLoading = true;
+            this.isFetchingUser = true;
             const result = await showUser();
             if (result._tag === 'Success') {
                 this.setUser(result.data);
             } else {
                 this.clear();
             }
-            this.isLoading = false;
+            this.isFetchingUser = false;
             return result;
         },
 
