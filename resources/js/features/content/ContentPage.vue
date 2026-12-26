@@ -3,7 +3,7 @@ import { onMounted, ref } from 'vue';
 import { useOfflineBlock } from '@/composables/useOfflineBlock';
 import { showContent } from '@/lib/api/client';
 import { toast } from '@/lib/toast';
-import type { ContentData } from '@/schemas/App/Data/Models';
+import type { ContentData } from '@/schemas/App/Data/Models/ContentData';
 
 const content = ref<readonly ContentData[]>([]);
 const { isBlocked, blockReason } = useOfflineBlock();

@@ -6,11 +6,9 @@ import {
     register as apiRegister,
     showUser,
 } from '@/lib/api/client';
-import type { UserData } from '@/schemas/App/Data/Models';
-import type {
-    LoginRequest,
-    RegisterRequest,
-} from '@/schemas/App/Data/Requests';
+import type { UserData } from '@/schemas/App/Data/Models/UserData';
+import type { LoginRequest } from '@/schemas/App/Data/Requests/LoginRequest';
+import type { RegisterRequest } from '@/schemas/App/Data/Requests/RegisterRequest';
 
 const USER_KEY = 'auth_user';
 

@@ -2,7 +2,7 @@
 import { watch } from 'vue';
 import { useNotificationsChannel } from '@/composables/useNotificationsChannel';
 import { toast } from '@/lib/toast';
-import { RealtimeMessageDataSchema } from '@/schemas/App/Data/Events';
+import { RealtimeMessageDataSchema } from '@/schemas/App/Data/Events/RealtimeMessageData';
 import { useAuthStore } from '@/stores/auth';
 
 const auth = useAuthStore();

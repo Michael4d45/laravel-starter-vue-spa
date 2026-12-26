@@ -33,7 +33,7 @@ A modern, high-performance **Laravel 12 + Vue 3** Single Page Application featur
 ### Backend
 - Business logic in **Action classes** (`app/Actions/`).
 - Data contracts in `app/Data/Models`, `app/Data/Requests`, `app/Data/Response`.
-- Type contracts are transformed to frontend schemas via `php artisan effect-schema:transform`.
+- Type contracts are transformed to frontend schemas via `npm run types:generate` (or `php artisan effect-schema:transform`) using `effect-schema.toml`.
 
 ### Frontend
 - App bootstrap + router: `resources/js/app/`.
@@ -84,7 +84,7 @@ composer run dev
 2. Add Data DTOs/Requests/Responses.
 3. Implement Action class.
 4. Register API route.
-5. Run `php artisan effect-schema:transform`.
+5. Run `npm run types:generate` (or `php artisan effect-schema:transform`).
 6. Add/extend API methods in `resources/js/lib/api/client.ts`.
 7. Implement/adjust Vue feature page and route.
 8. Add/update tests.
@@ -105,7 +105,7 @@ composer run dev
 ```
 
 ### Useful Commands
-- `php artisan effect-schema:transform` – sync PHP data contracts to TS schemas.
+- `npm run types:generate` – sync PHP data contracts to TS schemas (also available via `php artisan effect-schema:transform`).
 - `php artisan reverb:start` – start realtime server.
 - `php artisan test` – run backend/browser tests.
 - `npm run format` – format frontend resources.

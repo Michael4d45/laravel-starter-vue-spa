@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "918203702f0b21a89710381630eb99c2",
+    "content-hash": "1fc861debcea4815e8fe143c6b7d0236",
     "packages": [
         {
             "name": "anourvalar/eloquent-serialize",
@@ -2593,73 +2593,6 @@
             "time": "2026-02-10T18:20:19+00:00"
         },
         {
-            "name": "laravel/pint",
-            "version": "v1.27.1",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/laravel/pint.git",
-                "reference": "54cca2de13790570c7b6f0f94f37896bee4abcb5"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/laravel/pint/zipball/54cca2de13790570c7b6f0f94f37896bee4abcb5",
-                "reference": "54cca2de13790570c7b6f0f94f37896bee4abcb5",
-                "shasum": ""
-            },
-            "require": {
-                "ext-json": "*",
-                "ext-mbstring": "*",
-                "ext-tokenizer": "*",
-                "ext-xml": "*",
-                "php": "^8.2.0"
-            },
-            "require-dev": {
-                "friendsofphp/php-cs-fixer": "^3.93.1",
-                "illuminate/view": "^12.51.0",
-                "larastan/larastan": "^3.9.2",
-                "laravel-zero/framework": "^12.0.5",
-                "mockery/mockery": "^1.6.12",
-                "nunomaduro/termwind": "^2.3.3",
-                "pestphp/pest": "^3.8.5"
-            },
-            "bin": [
-                "builds/pint"
-            ],
-            "type": "project",
-            "autoload": {
-                "psr-4": {
-                    "App\\": "app/",
-                    "Database\\Seeders\\": "database/seeders/",
-                    "Database\\Factories\\": "database/factories/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Nuno Maduro",
-                    "email": "enunomaduro@gmail.com"
-                }
-            ],
-            "description": "An opinionated code formatter for PHP.",
-            "homepage": "https://laravel.com",
-            "keywords": [
-                "dev",
-                "format",
-                "formatter",
-                "lint",
-                "linter",
-                "php"
-            ],
-            "support": {
-                "issues": "https://github.com/laravel/pint/issues",
-                "source": "https://github.com/laravel/pint"
-            },
-            "time": "2026-02-10T20:00:20+00:00"
-        },
-        {
             "name": "laravel/prompts",
             "version": "v0.3.13",
             "source": {
@@ -2992,74 +2925,6 @@
                 "source": "https://github.com/laravel/socialite"
             },
             "time": "2026-01-10T16:07:28+00:00"
-        },
-        {
-            "name": "laravel/surveyor",
-            "version": "v0.1.7",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/laravel/surveyor.git",
-                "reference": "502f561a09929d43350030035a1d82bd87ac5980"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/laravel/surveyor/zipball/502f561a09929d43350030035a1d82bd87ac5980",
-                "reference": "502f561a09929d43350030035a1d82bd87ac5980",
-                "shasum": ""
-            },
-            "require": {
-                "illuminate/console": "^11.0|^12.0",
-                "illuminate/contracts": "^11.0|^12.0",
-                "illuminate/routing": "^11.0|^12.0",
-                "illuminate/support": "^11.0|^12.0",
-                "laravel/pint": "^1.22",
-                "nikic/php-parser": "^5.4",
-                "php": "^8.2",
-                "phpstan/phpdoc-parser": "^2.1",
-                "spatie/php-structure-discoverer": "^2.3"
-            },
-            "require-dev": {
-                "mockery/mockery": "^1.6",
-                "orchestra/testbench": "^9.0|^10.0",
-                "pestphp/pest": "^3.0",
-                "phpstan/phpstan": "^2.1"
-            },
-            "type": "library",
-            "extra": {
-                "laravel": {
-                    "providers": [
-                        "Laravel\\Surveyor\\SurveyorServiceProvider"
-                    ]
-                },
-                "branch-alias": {
-                    "dev-master": "1.x-dev"
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "Laravel\\Surveyor\\": "src/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Taylor Otwell",
-                    "email": "taylor@laravel.com"
-                }
-            ],
-            "description": "Static analysis tool for Laravel applications.",
-            "homepage": "https://github.com/laravel/surveyor",
-            "keywords": [
-                "laravel"
-            ],
-            "support": {
-                "issues": "https://github.com/laravel/surveyor/issues",
-                "source": "https://github.com/laravel/surveyor"
-            },
-            "time": "2026-01-09T16:25:47+00:00"
         },
         {
             "name": "league/commonmark",
@@ -4006,31 +3871,21 @@
         },
         {
             "name": "michael4d45/effect-schema-generator",
-            "version": "v0.2.9",
+            "version": "v0.7.2",
             "source": {
                 "type": "git",
-                "url": "https://github.com/Michael4d45/Laravel-Effect-Generator.git",
-                "reference": "ce028f77a30acbe7bddbcfb57a81b2a00e42b40f"
+                "url": "https://github.com/Michael4d45/effect-schema-generator.git",
+                "reference": "cea917076be9f7a7ca9582f13f5ba4170685a55c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Michael4d45/Laravel-Effect-Generator/zipball/ce028f77a30acbe7bddbcfb57a81b2a00e42b40f",
-                "reference": "ce028f77a30acbe7bddbcfb57a81b2a00e42b40f",
+                "url": "https://api.github.com/repos/Michael4d45/effect-schema-generator/zipball/cea917076be9f7a7ca9582f13f5ba4170685a55c",
+                "reference": "cea917076be9f7a7ca9582f13f5ba4170685a55c",
                 "shasum": ""
             },
             "require": {
-                "laravel/framework": "^11.0|^12.0",
-                "laravel/surveyor": "^0.1",
-                "nikic/php-parser": "^5.4",
-                "php": "^8.3",
-                "phpdocumentor/reflection-docblock": "^5.3",
-                "spatie/laravel-data": "^4.0"
-            },
-            "require-dev": {
-                "carthage-software/mago": "^1.2",
-                "michael4d45/coverage-treemap": "^1.0.0",
-                "orchestra/testbench": "^10.0",
-                "pestphp/pest": "^4.0"
+                "laravel/framework": "^12.0|^13.0",
+                "php": "^8.3"
             },
             "type": "library",
             "extra": {
@@ -4042,7 +3897,7 @@
             },
             "autoload": {
                 "psr-4": {
-                    "EffectSchemaGenerator\\": "src/"
+                    "EffectSchemaGenerator\\": "php/src/"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
@@ -4055,7 +3910,8 @@
                     "email": "michael4d45@gmail.com"
                 }
             ],
-            "description": "Generate TypeScript interfaces and Effect schemas from PHP Spatie Data classes",
+            "description": "PHP attributes and Artisan wrapper for the Rust effect-schema binary",
+            "homepage": "https://github.com/Michael4d45/effect-schema-generator",
             "keywords": [
                 "effect-ts",
                 "laravel",
@@ -4064,10 +3920,11 @@
                 "typescript"
             ],
             "support": {
-                "issues": "https://github.com/Michael4d45/Laravel-Effect-Generator/issues",
-                "source": "https://github.com/Michael4d45/Laravel-Effect-Generator/tree/v0.2.9"
+                "issues": "https://github.com/Michael4d45/effect-schema-generator/issues",
+                "source": "https://github.com/Michael4d45/effect-schema-generator"
             },
-            "time": "2026-02-12T18:37:09+00:00"
+            "time": "2026-12-12T02:52:11+00:00",
+            "published-time": "2026-12-12T02:53:17+00:00"
         },
         {
             "name": "michael4d45/filament-system-info-widget",
@@ -15365,5 +15222,5 @@
         "php": "^8.5"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }

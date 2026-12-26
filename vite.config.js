@@ -4,7 +4,7 @@ import vue from '@vitejs/plugin-vue';
 import laravel from 'laravel-vite-plugin';
 import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
-import { laravelDataTypes } from './laravelDataTypes';
+import { laravelDataTypes } from '@michael4d45/effect-schema-generator/vite';
 
 export default defineConfig({
     plugins: [

@@ -9,25 +9,19 @@ import {
     sendWithPayload,
     withRetry,
 } from '@/lib/api/core';
-import { UserDataSchema } from '@/schemas/App/Data/Models';
-import type {
-    AuthenticateBroadcastingRequest,
-    LoginRequest,
-    RegisterRequest,
-    ResetPasswordRequest,
-} from '@/schemas/App/Data/Requests';
-import {
-    AuthenticateBroadcastingRequestSchema,
-    LoginRequestSchema,
-    RegisterRequestSchema,
-    ResetPasswordRequestSchema,
-} from '@/schemas/App/Data/Requests';
-import {
-    AuthenticateBroadcastingResponseSchema,
-    ContentItemsSchema,
-    DisconnectGoogleResponseSchema,
-    MessageResponseSchema,
-} from '@/schemas/App/Data/Response';
+import { UserDataSchema } from '@/schemas/App/Data/Models/UserData';
+import type { AuthenticateBroadcastingRequest } from '@/schemas/App/Data/Requests/AuthenticateBroadcastingRequest';
+import { AuthenticateBroadcastingRequestSchema } from '@/schemas/App/Data/Requests/AuthenticateBroadcastingRequest';
+import type { LoginRequest } from '@/schemas/App/Data/Requests/LoginRequest';
+import { LoginRequestSchema } from '@/schemas/App/Data/Requests/LoginRequest';
+import type { RegisterRequest } from '@/schemas/App/Data/Requests/RegisterRequest';
+import { RegisterRequestSchema } from '@/schemas/App/Data/Requests/RegisterRequest';
+import type { ResetPasswordRequest } from '@/schemas/App/Data/Requests/ResetPasswordRequest';
+import { ResetPasswordRequestSchema } from '@/schemas/App/Data/Requests/ResetPasswordRequest';
+import { AuthenticateBroadcastingResponseSchema } from '@/schemas/App/Data/Response/AuthenticateBroadcastingResponse';
+import { ContentItemsSchema } from '@/schemas/App/Data/Response/ContentItems';
+import { DisconnectGoogleResponseSchema } from '@/schemas/App/Data/Response/DisconnectGoogleResponse';
+import { MessageResponseSchema } from '@/schemas/App/Data/Response/MessageResponse';
 
 export async function login(payload: LoginRequest) {
     return runEffect(

@@ -9,12 +9,13 @@
         "format": "prettier --write resources/",
         "format:check": "prettier --check resources/",
         "lint": "eslint . --fix",
-        "types": "vue-tsc --noEmit"
+        "types": "vue-tsc --noEmit",
+        "types:generate": "effect-schema transform --config effect-schema.toml"
     },
     "devDependencies": {
         "@eslint/js": "^9.39.2",
+        "@michael4d45/effect-schema-generator": "^0.7.2",
         "@tailwindcss/vite": "^4.1.18",
-        "@types/minimatch": "^5.1.2",
         "@vitejs/plugin-vue": "^6.0.0",
         "@vue/eslint-config-typescript": "^14.7.0",
         "concurrently": "^9.0.1",

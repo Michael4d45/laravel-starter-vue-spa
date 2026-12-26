@@ -20,7 +20,6 @@ export default defineConfigWithVueTs(
             'vite.config.ts',
             'resources/js/components/ui/*',
             'resources/js/schemas/*',
-            'laravelDataTypes.ts',
         ],
     },
     {

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { useNotificationsChannel } from '@/composables/useNotificationsChannel';
 import { usePresenceChannel } from '@/composables/usePresenceChannel';
-import { RealtimeMessageDataSchema } from '@/schemas/App/Data/Events';
+import { RealtimeMessageDataSchema } from '@/schemas/App/Data/Events/RealtimeMessageData';
 import { useAuthStore } from '@/stores/auth';
 
 const auth = useAuthStore();
